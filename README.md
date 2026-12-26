@@ -28,4 +28,4 @@ From-scratch greedy **Speculative Decoding with exact KV-cache rollback** benchm
 
 ## For Agents
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)** for exact hardware prerequisites, install commands, local tests, GPU benchmark commands, and file layout.
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)** for exact hardware prerequisites, install commands, local tests, GPU benchmark commands, and file layout.
